@@ -1,4 +1,4 @@
-const CACHE_NAME = "loss-adjuster-study-0b7e0737551e";
+const CACHE_NAME = "loss-adjuster-study-0c0794a524b2";
 const APP_FILES = ["./index.html", "./manifest.webmanifest", "./app-icon.svg", "./app-icon-192.png", "./app-icon-512.png"];
 self.addEventListener("install", event => {
   event.waitUntil(caches.open(CACHE_NAME).then(cache => cache.addAll(APP_FILES)).then(() => self.skipWaiting()));
